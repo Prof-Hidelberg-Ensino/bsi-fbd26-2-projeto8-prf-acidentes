@@ -131,7 +131,7 @@ O recorte tem volume que sustenta a análise, e a coordenada foi validada antes 
 | Nome | Etapa sob responsabilidade |
 |---|---|
 | João Everthon |  validação das coordenadas e redação deste documento |
-| Kauã Henrique | |
+| Kauã Henrique | Download da base de dados em csv, parse para tabela de STAGING |
 | Maria Alícia | |
 | Érico Pires | |
 | Julio Cezar | |
@@ -157,5 +157,5 @@ Duas conversas com o Claude (Anthropic) apoiaram esta fase:
    > Link público da conversa: _____
 2. Criação e investigação do algoritmo de parse dos dados para estruturação em SQL (tabelas de staging, bug de conversão de datas).
    > Link público da conversa: _____
-
+   [Canversa - Claude - script de STAGING](https://claude.ai/share/6b45e0e5-2052-41a9-b1ce-55b9b351e106)
 ---
