@@ -100,11 +100,11 @@ ACIDENTE (1) ──< PESSOA (N)
 O recorte tem volume que sustenta a análise, e a coordenada foi validada antes de ser usada, não assumida. Diferente de uma escolha baseada só na existência da coluna lat/long, o caminho até aqui envolveu encontrar e corrigir dois problemas reais (parsing decimal e metodologia do teste de plausibilidade) e chegar a uma consistência estatística forte.
 
 ### Perguntas que o banco deverá responder
-
 1. Existem clusters geográficos que concentram acidentes de múltiplos tipos e causas, sugerindo problema de infraestrutura em vez de comportamento pontual do condutor?
 2. Os trechos com maior concentração de acidentes coincidem com os de maior letalidade, ou existem "pontos cegos", com poucos acidentes e alta gravidade?
 3. Coordenadas repetidas entre acidentes concentram tipos ou causas específicas, diferentes do padrão geral da rodovia?
 4. Rodovias com maior extensão numa UF apresentam maior densidade de acidentes noturnos, e isso muda com o traçado da via?
+
 
 ---
 
