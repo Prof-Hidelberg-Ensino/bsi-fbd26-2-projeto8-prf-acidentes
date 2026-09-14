@@ -133,8 +133,8 @@ O recorte tem volume que sustenta a análise, e a coordenada foi validada antes 
 | João Everthon |  validação das coordenadas e redação deste documento |
 | Kauã Henrique | Download da base de dados em csv, parse para tabela de STAGING |
 | Maria Alícia | |
-| Érico Pires | |
-| Julio Cezar | |
+| Érico Pires | Confeccionar Slides para a apresentação em sala|
+| Julio Cezar | Confeccionar Slides e apresentação|
 
 ---
 
@@ -145,7 +145,7 @@ O recorte tem volume que sustenta a análise, e a coordenada foi validada antes 
 | Data | Participantes | Pauta / decisões |
 |---|---|---|
 | 08/09/2026 | João Everthon, Kauã Henrique, Maria Alícia, Érico Pires, Julio Cezar | Reunião via Meet. Definição dos subtemas e divisão de tarefas. |
-| 13/09/2026 | | Reunião via Meet. Montagem do slide de apresentação (fluxo desta fase). |
+| 13/09/2026 | Júlio e Érico| Reunião via Meet. Montagem do slide de apresentação (fluxo desta fase). |
 
 ---
 
