@@ -154,7 +154,7 @@ O recorte tem volume que sustenta a análise, e a coordenada foi validada antes 
 Duas conversas com o Claude (Anthropic) apoiaram esta fase:
 
 1. Exploração dos dados, construção e depuração do pipeline de validação geoespacial.        
-   > Link público da conversa: _____
+   > Link público da conversa: _____ [Conversa Claude - Validação Geoespacial](https://claude.ai/share/ca4153a4-4e2a-45fa-90dd-f27a3e386501)
 2. Criação e investigação do algoritmo de parse dos dados para estruturação em SQL (tabelas de staging, bug de conversão de datas).
    > Link público da conversa: _____
    [Canversa - Claude - script de STAGING](https://claude.ai/share/6b45e0e5-2052-41a9-b1ce-55b9b351e106)
