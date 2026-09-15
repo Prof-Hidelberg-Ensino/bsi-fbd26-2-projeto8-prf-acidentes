@@ -132,7 +132,7 @@ O recorte tem volume que sustenta a análise, e a coordenada foi validada antes 
 |---|---|
 | João Everthon |  validação das coordenadas e redação deste documento |
 | Kauã Henrique | Download da base de dados em csv, parse para tabela de STAGING |
-| Maria Alícia | |
+| Maria Alícia |Auxílio na definição dos subtemas, perguntas e slide |
 | Érico Pires | Confeccionar Slides para a apresentação em sala|
 | Julio Cezar | Confeccionar Slides e apresentação|
 
