@@ -159,3 +159,14 @@ Duas conversas com o Claude (Anthropic) apoiaram esta fase:
    > Link público da conversa: _____
    [Canversa - Claude - script de STAGING](https://claude.ai/share/6b45e0e5-2052-41a9-b1ce-55b9b351e106)
 ---
+
+---
+
+## 9. Apresentação
+
+Pitch de 10 minutos da Fase 01.
+
+| Material | Link |
+|---|---|
+| Slide em PDF | [Slides do projeto FBD — 1ª etapa](<Slides do projeto FBD - 1ª etapa.pdf>) |
+| Vídeo da apresentação | [YouTube (não listado)](https://youtu.be/SEU-CODIGO-AQUI) |
