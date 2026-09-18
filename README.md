@@ -169,4 +169,4 @@ Pitch de 10 minutos da Fase 01.
 | Material | Link |
 |---|---|
 | Slide em PDF | [Slides do projeto FBD — 1ª etapa](<Slides do projeto FBD - 1ª etapa.pdf>) |
-| Vídeo da apresentação | [YouTube (não listado)](https://youtu.be/SEU-CODIGO-AQUI) |
+| Vídeo da apresentação | [YouTube ](https://youtu.be/hHYtvnSEuAs) |
