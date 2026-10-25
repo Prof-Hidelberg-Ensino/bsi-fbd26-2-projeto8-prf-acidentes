@@ -131,7 +131,7 @@ O recorte tem volume que sustenta a análise, e a coordenada foi validada antes 
 | Nome | Etapa sob responsabilidade |
 |---|---|
 | João Everthon |  validação das coordenadas e redação deste documento |
-| Kauã Henrique | Download da base de dados em csv, parse para tabela de STAGING |
+| Kauã Henrique | 1. Download da base de dados em csv <br> 2. parse para tabela de STAGING <br> 3. criação do segundo DER (Uso de IA) <br> 4. criação do dicionário de dados do DER|
 | Maria Alícia |Auxílio na definição dos subtemas, perguntas e slide |
 | Érico Pires | Confeccionar Slides para a apresentação em sala|
 | Julio Cezar | Confeccionar Slides e apresentação|
@@ -170,3 +170,4 @@ Pitch de 10 minutos da Fase 01.
 |---|---|
 | Slide em PDF | [Slides do projeto FBD — 1ª etapa](<Slides do projeto FBD - 1ª etapa.pdf>) |
 | Vídeo da apresentação | [YouTube ](https://youtu.be/hHYtvnSEuAs) |
+| Modelagem do DER e Dicionário de Dados (2° DER)| [DER e Dicionário de Dados - Gemini](https://share.gemini.google/bUpySgiQHjOS) <br> [DER e Dicionário de Dados - Claude](https://claude.ai/share/7999ead1-6a44-4e9e-b0f3-684135b69472) |
