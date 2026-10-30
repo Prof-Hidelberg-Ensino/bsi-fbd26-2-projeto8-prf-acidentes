@@ -137,7 +137,7 @@ O recorte tem volume que sustenta a análise, e a coordenada foi validada antes 
 | Érico Pires | Confeccionar Slides para a apresentação em sala|
 | Julio Cezar | Confeccionar Slides, Compilação e edição do Video da apresentação e Apresentação|
 =======
-| Érico Pires | 1.Confeccionar Slides para a apresentação em sala <br> 2. Criação da versão 1 do DER|
+| Érico Pires | 1.Confeccionar Slides para a apresentação em sala <br> 2. Criação do DER - versão 1 |
 | Julio Cezar | Confeccionar Slides e apresentação|
 >>>>>>> 8b9fc4f (README.md)
 
