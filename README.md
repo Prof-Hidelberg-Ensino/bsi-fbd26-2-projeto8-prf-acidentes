@@ -153,7 +153,7 @@ Com esse modelo relacional, será possível obter insights de quais rodovias sã
 |---|---|
 | João Everthon |  validação das coordenadas e redação deste documento |
 | Kauã Henrique | 1. Download da base de dados em csv <br> 2. parse para tabela de STAGING <br> 3. criação do segundo DER (Uso de IA) <br> 4. criação do dicionário de dados do DER|
-| Maria Alícia |Auxílio na definição dos subtemas, perguntas e slide |
+| Maria Alícia |1. Auxílio na definição dos subtemas, perguntas e slide 2. Elaboração do roteiro de apresentação do segundo vídeo |
 | Érico Pires | Confeccionar Slides para a apresentação em sala|
 | Julio Cezar | Confeccionar Slides e apresentação|
 
