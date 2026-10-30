@@ -151,7 +151,7 @@ Com esse modelo relacional, será possível obter insights de quais rodovias sã
 
 | Nome | Etapa sob responsabilidade |
 |---|---|
-| João Everthon |  validação das coordenadas e redação deste documento |
+| João Everthon |  1. Validação de coordenadas (Haversine e Spearman)<br>2. Redação e manutenção do README |
 | Kauã Henrique | 1. Download da base de dados em csv <br> 2. parse para tabela de STAGING <br> 3. criação do segundo DER (Uso de IA) <br> 4. criação do dicionário de dados do DER|
 | Maria Alícia |1. Auxílio na definição dos subtemas, perguntas e slide 2. Elaboração do roteiro de apresentação do segundo vídeo |
 | Érico Pires | 1.Confeccionar Slides para a apresentação em sala <br> 2. Criação do DER - versão 1 |
@@ -191,7 +191,8 @@ Pitch de 10 minutos da Fase 01.
 
 | Material | Link |
 |---|---|
-| Slide em PDF | [Slides do projeto FBD — 1ª etapa](<Slides do projeto FBD - 1ª etapa.pdf>) |
-| Vídeo da apresentação | [YouTube ](https://youtu.be/hHYtvnSEuAs) |
+| Slide em PDF — Fase 01 | [Slides do projeto FBD — 1ª etapa](<Slides do projeto FBD - 1ª etapa.pdf>) |
+| Slides em PDF — Fase 02 | [SLIDES Fase 2.pdf](<SLIDES Fase 2.pdf>) |
+| Vídeo da apresentação Fase 1 | [YouTube ](https://youtu.be/hHYtvnSEuAs) |
 | Vídeo da apresentação Fase 2 | [YouTube ](https://youtu.be/Nu18L4W3T5Q) |
 
