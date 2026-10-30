@@ -134,7 +134,7 @@ O recorte tem volume que sustenta a análise, e a coordenada foi validada antes 
 | Kauã Henrique | 1. Download da base de dados em csv <br> 2. parse para tabela de STAGING <br> 3. criação do segundo DER (Uso de IA) <br> 4. criação do dicionário de dados do DER|
 | Maria Alícia |Auxílio na definição dos subtemas, perguntas e slide |
 | Érico Pires | Confeccionar Slides para a apresentação em sala|
-| Julio Cezar | Confeccionar Slides e apresentação|
+| Julio Cezar | Confeccionar Slides, Compilação e edição do Video da apresentação e Apresentação|
 
 ---
 
