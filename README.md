@@ -154,8 +154,8 @@ Com esse modelo relacional, será possível obter insights de quais rodovias sã
 | João Everthon |  validação das coordenadas e redação deste documento |
 | Kauã Henrique | 1. Download da base de dados em csv <br> 2. parse para tabela de STAGING <br> 3. criação do segundo DER (Uso de IA) <br> 4. criação do dicionário de dados do DER|
 | Maria Alícia |1. Auxílio na definição dos subtemas, perguntas e slide 2. Elaboração do roteiro de apresentação do segundo vídeo |
-| Érico Pires | Confeccionar Slides para a apresentação em sala|
-| Julio Cezar | Confeccionar Slides e apresentação|
+| Érico Pires | 1.Confeccionar Slides para a apresentação em sala <br> 2. Criação do DER - versão 1 |
+| Julio Cezar | 1. Confeccionar Slides, Compilação e edição do Video da apresentação e Apresentação <br>2.Confeccionar Slides e apresentação |
 
 ---
 
@@ -193,4 +193,5 @@ Pitch de 10 minutos da Fase 01.
 |---|---|
 | Slide em PDF | [Slides do projeto FBD — 1ª etapa](<Slides do projeto FBD - 1ª etapa.pdf>) |
 | Vídeo da apresentação | [YouTube ](https://youtu.be/hHYtvnSEuAs) |
+| Vídeo da apresentação Fase 2 | [YouTube ](https://youtu.be/Nu18L4W3T5Q) |
 
