@@ -126,7 +126,7 @@ O recorte tem volume que sustenta a análise, e a coordenada foi validada antes 
 
 ---
 
-## O QUE MUDOU DO ENTREGÁVEL 1 PARA O ENTREGÁVEL 2
+## 6. O QUE MUDOU DO ENTREGÁVEL 1 PARA O ENTREGÁVEL 2
 
 ### Escopo Amplo da Tabela Original
 
@@ -145,7 +145,7 @@ Com esse modelo relacional, será possível obter insights de quais rodovias sã
 
 --- 
 
-## 6. Divisão de responsabilidades
+## 7. Divisão de responsabilidades
 
 > Cada integrante preenche a própria linha e faz commit da atualização.
 
@@ -159,7 +159,7 @@ Com esse modelo relacional, será possível obter insights de quais rodovias sã
 
 ---
 
-## 7. Relatório resumido de reuniões
+## 8. Relatório resumido de reuniões
 
 > Cada integrante confirma presença e registra as decisões da reunião em que participou.
 
@@ -170,7 +170,7 @@ Com esse modelo relacional, será possível obter insights de quais rodovias sã
 
 ---
 
-## 8. Uso de IA
+## 9. Uso de IA
 
 Duas conversas com o Claude (Anthropic) apoiaram esta fase:
 
@@ -185,7 +185,7 @@ Duas conversas com o Claude (Anthropic) apoiaram esta fase:
 
 ---
 
-## 9. Apresentação
+## 10. Apresentação
 
 Pitch de 10 minutos da Fase 01.
 
