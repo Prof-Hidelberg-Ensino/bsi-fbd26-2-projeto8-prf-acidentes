@@ -3,3 +3,5 @@ Tabela_de_Staging-Organizados_Parcialmente/tabela_de_staging_acidentes.zip filte
 normalizacao/malhas_de_normalizacao/rodovias_Geo.json filter=lfs diff=lfs merge=lfs -text
 normalizacao/malhas_de_normalizacao/ filter=lfs diff=lfs merge=lfs -text
 normalizacao/script_normalizacao/ filter=lfs diff=lfs merge=lfs -text
+*.csv filter=lfs diff=lfs merge=lfs -text
+*.shp filter=lfs diff=lfs merge=lfs -text
