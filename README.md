@@ -123,7 +123,11 @@ O recorte tem volume que sustenta a análise, e a coordenada foi validada antes 
 11. Definição do subtema e formulação das perguntas de pesquisa
 12. Criação/Modelagem do DER
 13. Criação do Dicionário de Dados
-
+14. Analise de propostas
+15. Criação de um novo DER
+16. Criação de um novo Dicionário de Dados
+17. Normalização e adição de colunas
+18. Script de população
 ---
 
 ## 6. O QUE MUDOU DO ENTREGÁVEL 1 PARA O ENTREGÁVEL 2
@@ -170,6 +174,19 @@ Com esse modelo relacional, será possível obter insights de quais rodovias sã
 
 ---
 
+## Modelo de Dados
+
+Aqui está apresentado o modelo de dados proposto.
+
+A seguir, o DER
+
+![DER](organizacao_dos_dados/V2/DER_PRF_V2.png)
+
+A seguir, o schema criado (arquivo .sql) e o DataBase Populado
+
+[Schema](tabela_do_modelo/schema.sql) <br> [Populado](tabela_do_modelo/tabela_populada.dump)
+---
+
 ## 9. Uso de IA
 
 Duas conversas com o Claude (Anthropic) apoiaram esta fase:
@@ -181,6 +198,9 @@ Duas conversas com o Claude (Anthropic) apoiaram esta fase:
 3. DER e Dicionário de Dados.
     > links público da conversa: <br>
    [DER e Dicionário de Dados - Gemini](https://share.gemini.google/bUpySgiQHjOS) <br> [DER e Dicionário de Dados - Claude](https://claude.ai/share/7999ead1-6a44-4e9e-b0f3-684135b69472) 
+4. Criação de Scripts de normalização geo e população de DataBase.
+    > links públicos da conversa:
+    [Normalização and população](https://claude.ai/share/8a1c500d-1361-4fe8-a865-4a7c268614d7)
 ---
 
 ---
