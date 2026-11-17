@@ -174,7 +174,7 @@ Com esse modelo relacional, será possível obter insights de quais rodovias sã
 
 ---
 
-## Modelo de Dados
+## 9. Modelo de Dados
 
 Aqui está apresentado o modelo de dados proposto.
 
@@ -187,7 +187,7 @@ A seguir, o schema criado (arquivo .sql) e o DataBase Populado
 [Schema](tabela_do_modelo/schema.sql) <br> [Populado](tabela_do_modelo/tabela_populada.dump)
 ---
 
-## 9. Uso de IA
+## 10. Uso de IA
 
 Duas conversas com o Claude (Anthropic) apoiaram esta fase:
 
@@ -205,7 +205,7 @@ Duas conversas com o Claude (Anthropic) apoiaram esta fase:
 
 ---
 
-## 10. Apresentação
+## 11. Apresentação
 
 Pitch de 10 minutos da Fase 01.
 
