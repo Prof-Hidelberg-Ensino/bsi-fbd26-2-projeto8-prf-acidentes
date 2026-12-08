@@ -216,4 +216,5 @@ Pitch de 10 minutos da Fase 01.
 | Vídeo da apresentação Fase 1 | [YouTube ](https://youtu.be/hHYtvnSEuAs) |
 | Vídeo da apresentação Fase 2 | [YouTube ](https://youtu.be/Nu18L4W3T5Q) |
 | Vídeo da apresentação Fase Final | [YouTube ](https://youtu.be/OIgXYr21i8A) |
+| Slides em PDF — Fase Final | [Pitch_FBD_Rodovias_mais_perigosas_do_Nordeste.pdf](https://github.com/user-attachments/files/36064748/Pitch_FBD_Rodovias_mais_perigosas_do_Nordeste.pdf) |
 
