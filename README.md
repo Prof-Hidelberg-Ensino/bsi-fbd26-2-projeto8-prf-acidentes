@@ -215,4 +215,5 @@ Pitch de 10 minutos da Fase 01.
 | Slides em PDF — Fase 02 | [SLIDES Fase 2.pdf](<SLIDES Fase 2.pdf>) |
 | Vídeo da apresentação Fase 1 | [YouTube ](https://youtu.be/hHYtvnSEuAs) |
 | Vídeo da apresentação Fase 2 | [YouTube ](https://youtu.be/Nu18L4W3T5Q) |
+| Vídeo da apresentação Fase Final | [YouTube ](https://youtu.be/OIgXYr21i8A) |
 
