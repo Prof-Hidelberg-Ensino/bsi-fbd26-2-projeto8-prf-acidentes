@@ -155,7 +155,7 @@ Com esse modelo relacional, será possível obter insights de quais rodovias sã
 
 | Nome | Etapa sob responsabilidade |
 |---|---|
-| João Everthon |  1. Validação de coordenadas (Haversine e Spearman)<br>2. Redação e manutenção do README |
+| João Everthon |  1. Validação de coordenadas (Haversine e Spearman)<br>2. Redação e manutenção do README<br>3. Dashboard no Metabase (consultas SQL, mapas e exportações)|
 | Kauã Henrique | 1. Download da base de dados em csv <br> 2. parse para tabela de STAGING <br> 3. criação do segundo DER (Uso de IA) <br> 4. criação do dicionário de dados do DER|
 | Maria Alícia |1. Auxílio na definição dos subtemas, perguntas e slide 2. Elaboração do roteiro de apresentação do segundo vídeo |
 | Érico Pires | 1.Confeccionar Slides para a apresentação em sala <br> 2. Criação do DER - versão 1 |
