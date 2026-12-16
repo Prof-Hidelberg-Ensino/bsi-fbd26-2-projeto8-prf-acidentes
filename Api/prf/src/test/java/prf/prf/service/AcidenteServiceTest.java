@@ -25,7 +25,7 @@ class AcidenteServiceTest {
     AcidenteService acidenteService;
 
     @Test
-    void temQueRetornarVitimasFataisQuandoSeHaPeloMenosUmObito() {
+    void temQueRetornarComVitimasFataisQuandoSeHaPeloMenosUmObito() {
         Pessoa pessoa1 = new Pessoa();
         pessoa1.setEstadoFisico("Óbito");
         pessoa1.setIdEnvolvido(1L);
@@ -39,7 +39,7 @@ class AcidenteServiceTest {
         when(acidenteRepository.findById(1L)).thenReturn(Optional.of(acidente));
 
 
-        String classificacao = AcidenteService.definirClassificacao(1L);
+        String classificacao = acidenteService.definirClassificacao(1L);
 
         assertEquals("Com Vítimas Fatais", classificacao);
 
