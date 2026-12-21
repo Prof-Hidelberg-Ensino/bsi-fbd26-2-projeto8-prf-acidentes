@@ -1,6 +1,8 @@
 # GUIA DE BACKUP
 ## ESTRUTURA
-- nome_do_backup_dd-mm-aaaa_HH:mm:ss.backup
+- nome_do_backup_dd-mm-aaaa_HH-mm-ss.backup
+
+<!-- [ALTERADO 2026-12 reorganização: ':' trocado por '-' nos nomes de arquivo (compatibilidade com Windows). Horários nos registros abaixo permanecem como no original.] -->
 
 ## REGISTROS
 
