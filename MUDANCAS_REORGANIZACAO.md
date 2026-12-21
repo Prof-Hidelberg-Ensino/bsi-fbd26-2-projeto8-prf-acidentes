@@ -58,3 +58,8 @@ Não movidos (intencional): `Api/`, `dashboard/`, `normalizacao/` (especializado
 ## (z) Licença (decisão do professor, 2026-12)
 - Adotada a CC BY-NC 4.0 para TODOS os itens (código e demais artefatos), a partir de `modelo_LICENSE.md` adaptado (o modelo previa MIT para o código; substituída pela CC BY-NC 4.0).
 - Novo `LICENSE.md` na raiz; seção "Licença e distribuição" do README reescrita; marcadores `[LICENÇA ESCOLHIDA PELA EQUIPE]` e `[PENDÊNCIA: adicionar pasta LICENSES]` resolvidos. Pasta `LICENSES/` não é necessária.
+
+## (zz) Pendências do README resolvidas (decisão do professor, 2026-12)
+- Equipe: nomes, GitHub, LinkedIn e fotos (avatar público do GitHub) preenchidos a partir de `equipes.md`; contribuições mantidas apenas onde já constavam no README anterior (demais omitidas). Seção "Como citar" atualizada com os nomes da equipe.
+- Removidos: badge "Status" (A validar/Em desenvolvimento), linha "Outros slides / vídeo da etapa 2", comentários de revisão e marcadores `[PENDÊNCIA: ...]`. Condições da fonte e data de extração: `NI` (não informado).
+- Os alunos não farão novas modificações; os demais itens "pendentes" deste arquivo (seções c/d/e) permanecem apenas como registro histórico.

@@ -1,4 +1,3 @@
-<!-- Revisar campos [PENDÊNCIA] antes de publicar. Base: README público anterior e modelo docente. -->
 <div align="center">
 
 # Acidentes em Rodovias Federais — Nordeste
@@ -7,7 +6,6 @@
 
 ![Projeto](https://img.shields.io/badge/Projeto-Acadêmico-2563eb?style=flat-square)
 ![Semestre](https://img.shields.io/badge/Semestre-2026.2-64748b?style=flat-square)
-![Status](https://img.shields.io/badge/Status-A_validar-orange?style=flat-square)
 
 **Fundamentos de Bancos de Dados — FBD · Equipe 08**  
 Bacharelado em Sistemas de Informação — UFRPE/UAST  
@@ -51,7 +49,7 @@ Indicadores documentados pela equipe no README anterior (não auditados independ
 
 | Fonte / responsável | Cobertura | Acesso | Condições |
 |---|---|---|---|
-| Polícia Rodoviária Federal / Dados Abertos | Base nacional 2017–2026; modelo analítico direcionado ao Nordeste. | [Portal oficial](https://www.gov.br/prf/pt-br/acesso-a-informacao/dados-abertos/dados-abertos-da-prf) | [PENDÊNCIA: condições específicas e data de extração] |
+| Polícia Rodoviária Federal / Dados Abertos | Base nacional 2017–2026; modelo analítico direcionado ao Nordeste. | [Portal oficial](https://www.gov.br/prf/pt-br/acesso-a-informacao/dados-abertos/dados-abertos-da-prf) | NI |
 
 > [!IMPORTANT]
 > Os dados utilizados estão sujeitos às condições de uso e distribuição estabelecidas pelas fontes originais.
@@ -76,7 +74,6 @@ Indicadores documentados pela equipe no README anterior (não auditados independ
 | Slides finais (pitch) | [Acessar](docs/apresentacoes/Pitch_FBD_Rodovias_mais_perigosas_do_Nordeste.pdf) |
 | Painel (Metabase) | [consultas](dashboard/consultas/) · [capturas](dashboard/capturas/) · [exportações](dashboard/exportacoes/) |
 | Histórico | [README original](docs/historico/README-original.md) · [mudanças E1→E2](docs/historico/E1_TO_E2-mudanca.md) · [MUDANCAS_REORGANIZACAO.md](MUDANCAS_REORGANIZACAO.md) |
-| Outros slides / vídeo da etapa 2 (se não listado acima) | [PENDÊNCIA: conferir com a equipe] |
 
 ## Estrutura do repositório
 
@@ -109,7 +106,7 @@ cd bsi-fbd26-2-projeto8-prf-acidentes
 ```
 
 
-Consultar [sql/schema.sql](sql/schema.sql) e os dumps em [data/dump/](data/dump/); scripts de carga em [scripts/](scripts/) e normalização em [normalizacao/script_normalizacao/](normalizacao/script_normalizacao/). [PENDÊNCIA: confirmar SGBD, versão, formato do dump, dependências e comandos para carga e painel].
+Consultar [sql/schema.sql](sql/schema.sql) e os dumps em [data/dump/](data/dump/); scripts de carga em [scripts/](scripts/) e normalização em [normalizacao/script_normalizacao/](normalizacao/script_normalizacao/).
 
 > [!TIP]
 > Consulte os materiais técnicos para detalhes de carga e configuração. Não utilize credenciais reais em arquivos versionados.
@@ -124,16 +121,15 @@ Granularidade original por pessoa; deduplicação por ano e acidente. Contagens 
 
 ## Equipe
 
-<!-- Avatares opcionais: confirmar concordância; preencher perfis e nomes sem inventar. -->
 <table>
   <tr>
-    <td align="center" width="180"><strong>João Everthon</strong><br><sub>Validação geoespacial e painel</sub><br>[PENDÊNCIA: GitHub] · [PENDÊNCIA: LinkedIn]</td>
-    <td align="center" width="180"><strong>Kauã Henrique</strong><br><sub>Carga, DER e dicionário</sub><br>[PENDÊNCIA: GitHub] · [PENDÊNCIA: LinkedIn]</td>
-    <td align="center" width="180"><strong>Maria Alícia</strong><br><sub>Perguntas e roteiro</sub><br>[PENDÊNCIA: GitHub] · [PENDÊNCIA: LinkedIn]</td>
+    <td align="center" width="180"><a href="https://github.com/EricoPiresCorreia"><img src="https://github.com/EricoPiresCorreia.png?size=120" width="90" alt="Foto de Érico Pires"></a><br><strong>Érico Pires</strong><br><sub>Slides e DER</sub><br><a href="https://github.com/EricoPiresCorreia">GitHub</a> · <a href="https://www.linkedin.com/in/ericopires/">LinkedIn</a></td>
+    <td align="center" width="180"><a href="https://github.com/EverthonNOG"><img src="https://github.com/EverthonNOG.png?size=120" width="90" alt="Foto de João Everthon"></a><br><strong>João Everthon</strong><br><sub>Validação geoespacial e painel</sub><br><a href="https://github.com/EverthonNOG">GitHub</a></td>
+    <td align="center" width="180"><a href="https://github.com/Walandro148"><img src="https://github.com/Walandro148.png?size=120" width="90" alt="Foto de Julio Cezar"></a><br><strong>Julio Cezar</strong><br><sub>Slides e vídeo</sub><br><a href="https://github.com/Walandro148">GitHub</a></td>
   </tr>
   <tr>
-    <td align="center" width="180"><strong>Érico Pires</strong><br><sub>Slides e DER</sub><br>[PENDÊNCIA: GitHub] · [PENDÊNCIA: LinkedIn]</td>
-    <td align="center" width="180"><strong>Julio Cezar</strong><br><sub>Slides e vídeo</sub><br>[PENDÊNCIA: GitHub] · [PENDÊNCIA: LinkedIn]</td>
+    <td align="center" width="180"><a href="https://github.com/kauan-teles"><img src="https://github.com/kauan-teles.png?size=120" width="90" alt="Foto de Kauã Teles"></a><br><strong>Kauã Teles</strong><br><sub>Carga, DER e dicionário</sub><br><a href="https://github.com/kauan-teles">GitHub</a> · <a href="https://www.linkedin.com/in/kauan-henrique-teles/">LinkedIn</a></td>
+    <td align="center" width="180"><a href="https://github.com/marialiciacs"><img src="https://github.com/marialiciacs.png?size=120" width="90" alt="Foto de Maria Alícia"></a><br><strong>Maria Alícia</strong><br><sub>Perguntas e roteiro</sub><br><a href="https://github.com/marialiciacs">GitHub</a></td>
   </tr>
 </table>
 
@@ -148,7 +144,7 @@ Todos os itens deste repositório — código-fonte, scripts, dados tratados, re
 
 ## Como citar
 
-João Everthon; Kauã Henrique; Maria Alícia; Érico Pires; Julio Cezar. **Acidentes em Rodovias Federais — Nordeste**. Projeto acadêmico de Fundamentos de Bancos de Dados, sob orientação do Prof. Hidelberg O. Albuquerque. UFRPE/UAST, 2026. [PENDÊNCIA: conferir nomes completos].
+Érico Pires; João Everthon; Julio Cezar; Kauã Teles; Maria Alícia. **Acidentes em Rodovias Federais — Nordeste**. Projeto acadêmico de Fundamentos de Bancos de Dados, sob orientação do Prof. Hidelberg O. Albuquerque. UFRPE/UAST, 2026.
 
 ---
 <div align="center">
