@@ -23,6 +23,7 @@ public class Pessoa {
     @Column(name = "id_envolvido")
     private Long idEnvolvido;
 
+    //A decidir o que fazer com essa coluna (generated ou não?)
     @Column(name = "id_pessoa", unique = true)
     private Long idPessoa;
 
