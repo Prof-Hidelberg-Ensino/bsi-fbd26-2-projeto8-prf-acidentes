@@ -23,6 +23,7 @@ public class Acidente {
 
     @Id
     @Column(name = "id_acidente")
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
     @Column(name = "classificacao_gravidade", nullable = false)
